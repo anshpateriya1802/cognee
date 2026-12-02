@@ -54,6 +54,7 @@ this workspace and never a runtime dependency of a connector
 | [Obsidian](connectors/obsidian) | [`cognee-connector-obsidian`](https://pypi.org/project/cognee-connector-obsidian/) | local | `obsidian` | ✅ | — | ported |
 | [OneNote](connectors/onenote) | [`cognee-connector-onenote`](https://pypi.org/project/cognee-connector-onenote/) | api_key | `onenote` | ✅ | — | ported |
 | [Slack](connectors/slack) | [`cognee-connector-slack`](https://pypi.org/project/cognee-connector-slack/) | oauth2 | `slack` | ✅ | — | ported |
+| [Substack](connectors/substack) | [`cognee-connector-substack`](https://pypi.org/project/cognee-connector-substack/) | local | `substack` | ✅ | — | ported |
 | [Vercel](connectors/vercel) | [`cognee-connector-vercel`](https://pypi.org/project/cognee-connector-vercel/) | api_key | `vercel` | ✅ | — | ported |
 <!-- inventory:end -->
 

@@ -240,6 +240,22 @@ connectors:
       cloud: null
     env_vars: [DROPBOX_CLIENT_ID, DROPBOX_CLIENT_SECRET, DROPBOX_REDIRECT_URI, DROPBOX_FRONTEND_BASE_URL, DROPBOX_STATE_SECRET, DROPBOX_MAX_FILE_SIZE_MB]
 
+  - slug: substack
+    package: cognee-connector-substack
+    module: cognee_connector_substack
+    directory: connectors/substack
+    display_name: "Substack"
+    auth: local
+    tier: null
+    sources: [substack]
+    hosts:
+      cognee: true
+      cloud: false
+    status: ported
+    origin:
+      cognee: null
+      cloud: null
+    env_vars: []
   - slug: vercel
     package: cognee-connector-vercel
     module: cognee_connector_vercel
