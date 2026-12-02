@@ -46,6 +46,7 @@ cognee-connector-vercel = { workspace = true }
 cognee-connector-dropbox = { workspace = true }
 cognee-connector-obsidian = { workspace = true }
 cognee-connector-onenote = { workspace = true }
+cognee-connector-substack = { workspace = true }
 
 [dependency-groups]
 # cognee is a development dependency of the workspace, not of any package: the

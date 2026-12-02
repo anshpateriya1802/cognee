@@ -256,3 +256,19 @@ connectors:
       cognee: "cognee/tasks/ingestion/connectors/vercel.py"
       cloud: null
     env_vars: []
+  - slug: substack
+    package: cognee-connector-substack
+    module: cognee_connector_substack
+    directory: connectors/substack
+    display_name: "Substack"
+    auth: local
+    tier: null
+    sources: [substack]
+    hosts:
+      cognee: false
+      cloud: false
+    status: ported
+    origin:
+      cognee: null
+      cloud: null
+    env_vars: []
